@@ -1,4 +1,4 @@
-package afsj.api.controller;
+package queja_cierta.api.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;

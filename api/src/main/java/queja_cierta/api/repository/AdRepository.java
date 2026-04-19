@@ -1,6 +1,6 @@
-package afsj.api.repository;
+package queja_cierta.api.repository;
 
-import afsj.api.entity.Ad;
+import queja_cierta.api.entity.Ad;
 
 import java.util.UUID;
 

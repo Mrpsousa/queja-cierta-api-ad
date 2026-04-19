@@ -1,4 +1,4 @@
-package afsj.api.entity;
+package queja_cierta.api.entity;
 
 import jakarta.persistence.*;
 
